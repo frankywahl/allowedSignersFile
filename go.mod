@@ -9,7 +9,7 @@ require (
 )
 
 require (
-	github.com/matryer/moq v0.7.1 // indirect
+	github.com/matryer/moq v0.8.1 // indirect
 	github.com/shurcooL/graphql v0.0.0-20220606043923-3cf50f8a0a29 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
